@@ -118,7 +118,7 @@ planets = {
         "fact": "Mercury has extreme temperature differences."
     },
     "Venus": {
-        "emoji": "♀️",
+        "emoji": "🔸️",
         "type": "Terrestrial planet",
         "distance": "108.2 million km",
         "day": "243 Earth days",
